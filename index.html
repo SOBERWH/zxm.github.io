@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <!-- 引入 CSS 样式 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Blog</h1>
+            <ul class="nav-list">
+                <li><a href="#" class="active">首页</a></li>
+                <li><a href="#">文章</a></li>
+                <li><a href="#">分类</a></li>
+                <li><a href="#">关于我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 横幅区域 -->
+    <header class="banner">
+        <div class="container">
+            <h2>分享生活与思考的小天地</h2>
+            <p>记录每一个值得留存的瞬间</p>
+        </div>
+    </header>
+
+    <!-- 文章列表区域 -->
+    <section class="article-section">
+        <div class="container">
+            <h3 class="section-title">最新文章</h3>
+            <div class="article-list">
+                <!-- 文章卡片 1 -->
+                <div class="article-card">
+                    <img src="https://picsum.photos/600/400?random=1" alt="文章封面">
+                    <div class="card-content">
+                        <h4>如何开始学习前端开发</h4>
+                        <p class="date">2024-05-10</p>
+                        <p class="summary">前端开发是入门编程的好选择，本文总结了从 HTML/CSS 到 JavaScript 的学习路径，帮助新手少走弯路...</p>
+                        <a href="#" class="read-more">阅读全文 →</a>
+                    </div>
+                </div>
+                <!-- 文章卡片 2 -->
+                <div class="article-card">
+                    <img src="https://picsum.photos/600/400?random=2" alt="文章封面">
+                    <div class="card-content">
+                        <h4>周末徒步：山林中的治愈时光</h4>
+                        <p class="date">2024-05-05</p>
+                        <p class="summary">远离城市喧嚣，走进山林感受自然。这次徒步路线难度适中，沿途风景绝美，适合周末放松身心...</p>
+                        <a href="#" class="read-more">阅读全文 →</a>
+                    </div>
+                </div>
+                <!-- 文章卡片 3 -->
+                <div class="article-card">
+                    <img src="https://picsum.photos/600/400?random=3" alt="文章封面">
+                    <div class="card-content">
+                        <h4>3 个提升效率的办公软件推荐</h4>
+                        <p class="date">2024-04-28</p>
+                        <p class="summary">日常办公中，好的工具能大幅提升效率。本文推荐 3 款小众但实用的软件，涵盖笔记、任务管理和文件处理...</p>
+                        <a href="#" class="read-more">阅读全文 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 回到顶部按钮 -->
+    <button id="backToTop" style="display: none;">↑ 回到顶部</button>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 我的个人博客 | 保留所有权利</p>
+        </div>
+    </footer>
+
+    <!-- 引入 JavaScript 文件 -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
